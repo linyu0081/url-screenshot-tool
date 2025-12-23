@@ -1,0 +1,555 @@
+============================================================
+URL截图处理报告
+============================================================
+
+处理摘要:
+  C列 (E列截图): 17 成功, 73 失败
+  G列 (H列截图): 0 成功, 88 失败
+
+------------------------------------------------------------
+C列URL处理详情:
+------------------------------------------------------------
+✓ 第1行: www.tigian.com
+   截图: screenshots_20251222_193413/E列_第1行.png
+
+✓ 第2行: www.chunyaedu.com
+   截图: screenshots_20251222_193413/E列_第2行.png
+
+✓ 第3行: www.bjhkm.com
+   截图: screenshots_20251222_193413/E列_第3行.png
+
+✓ 第4行: hqgjzz.com
+   截图: screenshots_20251222_193413/E列_第4行.png
+
+✓ 第5行: www.xinyinte.com
+   截图: screenshots_20251222_193413/E列_第5行.png
+
+✓ 第6行: belcoscape.com
+   截图: screenshots_20251222_193413/E列_第6行.png
+
+✓ 第7行: www.dazss.com
+   截图: screenshots_20251222_193413/E列_第7行.png
+
+✗ 第8行: tv.jhyw10086.com
+   错误: 页面加载超时
+
+✓ 第9行: www.gtff88.com
+   截图: screenshots_20251222_193413/E列_第9行.png
+
+✗ 第10行: www.fdcdy.com
+   错误: 无法访问: Message: unknown error: net::ERR_SSL_PROTOCOL_ERROR
+  (Session info: chrome=143.0.7499.148)
+Stacktra
+
+✓ 第11行: www.jinlianchu.com
+   截图: screenshots_20251222_193413/E列_第11行.png
+
+✓ 第12行: m.jinlianchu.com
+   截图: screenshots_20251222_193413/E列_第12行.png
+
+✓ 第13行: www.zzbddt.com
+   截图: screenshots_20251222_193413/E列_第13行.png
+
+✓ 第14行: www.haixinhui.com
+   截图: screenshots_20251222_193413/E列_第14行.png
+
+✓ 第15行: www.babocc.com
+   截图: screenshots_20251222_193413/E列_第15行.png
+
+✓ 第16行: rr123.cc
+   截图: screenshots_20251222_193413/E列_第16行.png
+
+✗ 第17行: cangzhuang.com
+   错误: 无法访问: Message: unknown error: net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH
+  (Session info: chrome=143.0.7499.1
+
+✓ 第18行: m.mpkbuy.com
+   截图: screenshots_20251222_193413/E列_第18行.png
+
+✗ 第19行: www.dfxzxl.com
+   错误: 无法访问: Message: unknown error: net::ERR_SSL_PROTOCOL_ERROR
+  (Session info: chrome=143.0.7499.148)
+Stacktra
+
+✗ 第20行: mzyaj.com
+   错误: 无法访问: Message: unknown error: net::ERR_SSL_PROTOCOL_ERROR
+  (Session info: chrome=143.0.7499.148)
+Stacktra
+
+✓ 第21行: www.qhhxs.com
+   截图: screenshots_20251222_193413/E列_第21行.png
+
+✓ 第22行: www.erpbit.com
+   截图: screenshots_20251222_193413/E列_第22行.png
+
+✗ 第23行: www.ztjzzweb.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第24行: cljtkj.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第25行: www.gangyi0086.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第26行: tv.dalisc.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第27行: www.52jisuan.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第28行: www.gzhljykj.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第29行: www.jstdkt.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第30行: www.nmhengli.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第31行: www.xyyxzzyc.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第32行: 19bid.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第33行: www.king48.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第34行: llxcgsjxx.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第35行: www.dgsxzn.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第36行: hbtaiyuan.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第37行: www.dmgxb.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第38行: www.sddsn.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第39行: www.sdlygroup.cn
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第40行: m.abadoc.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第41行: www.lyzxdlgc.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第42行: www.yongsheng56.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第43行: www.lyjzedu.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第44行: www.hbwoxuanqiaojia.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第45行: www.zzzhongzhou.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第46行: www.yteedz.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第47行: www.weinfilm.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第48行: www.yingyuanvs.net
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第49行: www.cqxhjt.cn
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第50行: www.yc010.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第51行: www.6skj.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第52行: www.housezhibo.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第53行: www.szql2013.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第54行: freeok7.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第55行: www.zhengyuzh.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第56行: www.nankaimba.org
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第57行: mv.702v.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第58行: www.19bid.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第59行: www.qrongl.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第60行: www.rr123.cc
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第61行: www.hainanwz.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第62行: www.yuanfangjx.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第63行: www.80sgod.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第64行: gz77.app
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第65行: gz1.co（引导下载页面）
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第66行: nangua888.com（引导下载）
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第67行: xn--ers80jrwu.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第68行: www.iyfn.cc
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第69行: www.yfvod.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第70行: www.ssdy.cc/
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第71行: www.jybnsm.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第72行: www.blackteacu.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第73行: movie.pypiao.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第74行: www.renruibiotech.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第75行: t.ikancc.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第76行: www.fujuzhen.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第77行: www.dlbytbq.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第78行: www.hbqajs.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第79行: m.zgyueshun.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第80行: www.jzxy315.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第81行: www.qsjj88.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第82行: www.20tv.cc
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第83行: www.epzhan.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第84行: v.dgbosun.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第85行: www.tuutv.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第86行: www.qitianzhengcai.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第87行: www.mdjmrxj.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第88行: m.ztjzzweb.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第89行: www.ahhy168.com
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第90行: tv.ziapi.cn
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+------------------------------------------------------------
+G列URL处理详情:
+------------------------------------------------------------
+✗ 第1行: https://www.tigian.com/album/xirenqimiaoye2.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第2行: https://www.chunyaedu.com/chunyaedudetail/3123/
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第3行: http://www.bjhkm.com/zongyi/xirenqimiaoye2/1-114.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第4行: http://hqgjzz.com/dbdl/159357.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第5行: http://www.xinyinte.com/voddetail/385220.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第6行: https://belcoscape.com/bepy/149494-1-116.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第7行: http://www.dazss.com/voddetail/670781.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第8行: https://tv.jhyw10086.com/voddetail/206570.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第9行: https://www.gtff88.com/voddetail/670781.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第10行: http://www.fdcdy.com/zongyi/xirenqimiaoye21/1-79.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第11行: http://www.jinlianchu.com/jlc/184219.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第12行: http://m.jinlianchu.com/jlc/184219.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第13行: https://www.zzbddt.com/voddetail/617285.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第14行: https://www.haixinhui.com/htdl/200318.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第15行: http://www.babocc.com/m/156582.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第16行: https://rr123.cc/detail/100800.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第17行: http://cangzhuang.com/zongyi/xirenqimiaoyedierji/
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第18行: https://m.mpkbuy.com/detail/187974.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第19行: http://www.dfxzxl.com/zongyi/xirenqimiaoyedierji/
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第20行: http://mzyaj.com/vbo/121441-0-0.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第21行: https://www.qhhxs.com/q/215127.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第22行: https://www.erpbit.com/rpbipy/172348-2-1.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第23行: https://www.ztjzzweb.com/ztdetail/186459.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第24行: https://cljtkj.com/zongyi/xirenqimiaoye2/1-1.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第25行: http://www.gangyi0086.com/detail/209816.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第26行: https://tv.dalisc.com/zongyi/xirenqimiaoye2/
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第27行: https://www.52jisuan.com/hechadetail/150751/
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第28行: https://www.gzhljykj.com/ngwupy/159169-2-95.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第29行: https://www.jstdkt.com/kkshiyidt/173669.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第30行: http://www.nmhengli.com/zongyi/xirenqimiaoye2/
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第31行: http://www.xyyxzzyc.com/voddetail/xirenqimiaoyedierji.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第32行: http://19bid.com/cvg/142579.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第33行: https://www.king48.com/jpyyvod/103686.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第34行: http://llxcgsjxx.com/zongyi/xirenqimiaoye2/
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第35行: http://www.dgsxzn.com/mbbadt/184867.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第36行: https://hbtaiyuan.com/zongyi/xirenqimiaoye2/1-71.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第37行: https://www.dmgxb.com/dmgxbdt/184342.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第38行: http://www.sddsn.com/nje/121277-0-47.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第39行: http://www.sdlygroup.cn/zongyi/xirenqimiaoye2/
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第40行: https://m.abadoc.com/p/143903-1-71.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第41行: http://www.lyzxdlgc.com/zongyi/xirenqimiaoye2/
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第42行: http://www.yongsheng56.com/zongyi/xirenqimiaoye2/
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第43行: https://www.lyjzedu.com/yjzeddt/184699.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第44行: https://www.hbwoxuanqiaojia.com/wfmbadt/178352.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第45行: https://www.zzzhongzhou.com/zhongzdt/161867.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第46行: http://www.yteedz.com/eny/121277.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第47行: https://www.weinfilm.com/weidetail/168076.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第48行: https://www.yingyuanvs.net/tcvod/208914.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第49行: http://www.cqxhjt.cn/cqdetail/213943.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第50行: http://www.yc010.com/jzxt/121486.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第51行: http://www.6skj.com/bxp/121366-0-0.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第52行: http://www.housezhibo.com/detail/159197.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第53行: http://www.szql2013.com/vsvod/162893.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第54行: https://freeok7.com/freeok-detail/165161.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第55行: https://www.zhengyuzh.com/gplay/217587-0-0.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第56行: https://www.nankaimba.org/navdl/137967.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第57行: https://mv.702v.com/v/203940/
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第58行: http://www.19bid.com/mko/142951-0-12.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第59行: https://www.qrongl.com/index.php/voddetail/89359.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第60行: https://www.rr123.cc/detail/100800.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第61行: https://www.hainanwz.com/dy/WiO778.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第62行: https://www.yuanfangjx.com/yunbo/310098
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第63行: https://www.80sgod.com/ju/40775（下载播放）
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第64行: https://gz77.app/videoDetail/105492
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第65行: https://xn--ers80jrwu.com/iyftv/84837/
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第66行: https://www.iyfn.cc/vod/2025494169
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第67行: https://www.yfvod.com/vodhtml/152311/
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第68行: https://www.ssdy.cc/video/400952.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第69行: https://www.jybnsm.com/jybview/208409.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第70行: http://www.blackteacu.com/guocanju/xiaoqiqingrang/
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第71行: https://movie.pypiao.com/play/73004-2-5.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第72行: https://www.renruibiotech.com/renview/204938.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第73行: https://t.ikancc.com/ccdt/166370.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第74行: https://www.fujuzhen.com/uzhedt/163160.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第75行: http://www.dlbytbq.com/guocanju/xiaoqiqingrang/
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第76行: https://www.hbqajs.com/qajsdt/183563.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第77行: http://m.zgyueshun.com/dyview/227261.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第78行: https://www.jzxy315.com/jzxy31dt/183055.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第79行: https://www.qsjj88.com/qsjview/208405.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第80行: https://www.20tv.cc/post/25083.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第81行: http://www.epzhan.com/guocanju/xiaoqiqingrang/
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第82行: https://v.dgbosun.com/dg/dlNCCS.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第83行: http://www.tuutv.com/vodplay/6000037-1-1.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第84行: https://www.qitianzhengcai.com/qitview/208383.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第85行: http://www.mdjmrxj.com/guocanju/xiaoqiqingrang/
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第86行: https://m.ztjzzweb.com/ztdetail/199601.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第87行: https://www.ahhy168.com/hhy168dt/194155.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+
+✗ 第88行: https://tv.ziapi.cn/movie/index73682.html
+   错误: 无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev
+

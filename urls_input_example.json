@@ -1,0 +1,13 @@
+{
+  "c_column": [
+    "https://www.baidu.com",
+    "www.google.com",
+    "github.com",
+    "example.com"
+  ],
+  "g_column": [
+    "http://www.taobao.com",
+    "bilibili.com",
+    "invalid-domain-12345.com"
+  ]
+}

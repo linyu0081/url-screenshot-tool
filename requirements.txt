@@ -1,0 +1,6 @@
+selenium>=4.0.0
+pyperclip>=1.8.0
+flask>=2.0.0
+flask-cors>=3.0.10
+openpyxl>=3.0.0
+Pillow>=9.0.0

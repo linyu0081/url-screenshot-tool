@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Screenshot outputs
+screenshots_*/
+!screenshots_*/report.txt
+!screenshots_*/processing_results.json
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local test files
+test_*.xlsx
+!create_test_*.py
+
+# Environment variables
+.env
+.env.local
+
+# Chrome driver
+chromedriver
+geckodriver
+
+# Backup files
+*.bak
+*~

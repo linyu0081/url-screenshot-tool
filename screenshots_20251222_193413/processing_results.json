@@ -1,0 +1,1258 @@
+{
+  "c_column": [
+    {
+      "row": 1,
+      "url": "www.tigian.com",
+      "screenshot": "screenshots_20251222_193413/E列_第1行.png",
+      "status": "success",
+      "error": null
+    },
+    {
+      "row": 2,
+      "url": "www.chunyaedu.com",
+      "screenshot": "screenshots_20251222_193413/E列_第2行.png",
+      "status": "success",
+      "error": null
+    },
+    {
+      "row": 3,
+      "url": "www.bjhkm.com",
+      "screenshot": "screenshots_20251222_193413/E列_第3行.png",
+      "status": "success",
+      "error": null
+    },
+    {
+      "row": 4,
+      "url": "hqgjzz.com",
+      "screenshot": "screenshots_20251222_193413/E列_第4行.png",
+      "status": "success",
+      "error": null
+    },
+    {
+      "row": 5,
+      "url": "www.xinyinte.com",
+      "screenshot": "screenshots_20251222_193413/E列_第5行.png",
+      "status": "success",
+      "error": null
+    },
+    {
+      "row": 6,
+      "url": "belcoscape.com",
+      "screenshot": "screenshots_20251222_193413/E列_第6行.png",
+      "status": "success",
+      "error": null
+    },
+    {
+      "row": 7,
+      "url": "www.dazss.com",
+      "screenshot": "screenshots_20251222_193413/E列_第7行.png",
+      "status": "success",
+      "error": null
+    },
+    {
+      "row": 8,
+      "url": "tv.jhyw10086.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "页面加载超时"
+    },
+    {
+      "row": 9,
+      "url": "www.gtff88.com",
+      "screenshot": "screenshots_20251222_193413/E列_第9行.png",
+      "status": "success",
+      "error": null
+    },
+    {
+      "row": 10,
+      "url": "www.fdcdy.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: unknown error: net::ERR_SSL_PROTOCOL_ERROR\n  (Session info: chrome=143.0.7499.148)\nStacktra"
+    },
+    {
+      "row": 11,
+      "url": "www.jinlianchu.com",
+      "screenshot": "screenshots_20251222_193413/E列_第11行.png",
+      "status": "success",
+      "error": null
+    },
+    {
+      "row": 12,
+      "url": "m.jinlianchu.com",
+      "screenshot": "screenshots_20251222_193413/E列_第12行.png",
+      "status": "success",
+      "error": null
+    },
+    {
+      "row": 13,
+      "url": "www.zzbddt.com",
+      "screenshot": "screenshots_20251222_193413/E列_第13行.png",
+      "status": "success",
+      "error": null
+    },
+    {
+      "row": 14,
+      "url": "www.haixinhui.com",
+      "screenshot": "screenshots_20251222_193413/E列_第14行.png",
+      "status": "success",
+      "error": null
+    },
+    {
+      "row": 15,
+      "url": "www.babocc.com",
+      "screenshot": "screenshots_20251222_193413/E列_第15行.png",
+      "status": "success",
+      "error": null
+    },
+    {
+      "row": 16,
+      "url": "rr123.cc",
+      "screenshot": "screenshots_20251222_193413/E列_第16行.png",
+      "status": "success",
+      "error": null
+    },
+    {
+      "row": 17,
+      "url": "cangzhuang.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: unknown error: net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH\n  (Session info: chrome=143.0.7499.1"
+    },
+    {
+      "row": 18,
+      "url": "m.mpkbuy.com",
+      "screenshot": "screenshots_20251222_193413/E列_第18行.png",
+      "status": "success",
+      "error": null
+    },
+    {
+      "row": 19,
+      "url": "www.dfxzxl.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: unknown error: net::ERR_SSL_PROTOCOL_ERROR\n  (Session info: chrome=143.0.7499.148)\nStacktra"
+    },
+    {
+      "row": 20,
+      "url": "mzyaj.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: unknown error: net::ERR_SSL_PROTOCOL_ERROR\n  (Session info: chrome=143.0.7499.148)\nStacktra"
+    },
+    {
+      "row": 21,
+      "url": "www.qhhxs.com",
+      "screenshot": "screenshots_20251222_193413/E列_第21行.png",
+      "status": "success",
+      "error": null
+    },
+    {
+      "row": 22,
+      "url": "www.erpbit.com",
+      "screenshot": "screenshots_20251222_193413/E列_第22行.png",
+      "status": "success",
+      "error": null
+    },
+    {
+      "row": 23,
+      "url": "www.ztjzzweb.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 24,
+      "url": "cljtkj.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 25,
+      "url": "www.gangyi0086.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 26,
+      "url": "tv.dalisc.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 27,
+      "url": "www.52jisuan.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 28,
+      "url": "www.gzhljykj.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 29,
+      "url": "www.jstdkt.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 30,
+      "url": "www.nmhengli.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 31,
+      "url": "www.xyyxzzyc.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 32,
+      "url": "19bid.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 33,
+      "url": "www.king48.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 34,
+      "url": "llxcgsjxx.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 35,
+      "url": "www.dgsxzn.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 36,
+      "url": "hbtaiyuan.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 37,
+      "url": "www.dmgxb.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 38,
+      "url": "www.sddsn.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 39,
+      "url": "www.sdlygroup.cn",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 40,
+      "url": "m.abadoc.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 41,
+      "url": "www.lyzxdlgc.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 42,
+      "url": "www.yongsheng56.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 43,
+      "url": "www.lyjzedu.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 44,
+      "url": "www.hbwoxuanqiaojia.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 45,
+      "url": "www.zzzhongzhou.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 46,
+      "url": "www.yteedz.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 47,
+      "url": "www.weinfilm.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 48,
+      "url": "www.yingyuanvs.net",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 49,
+      "url": "www.cqxhjt.cn",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 50,
+      "url": "www.yc010.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 51,
+      "url": "www.6skj.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 52,
+      "url": "www.housezhibo.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 53,
+      "url": "www.szql2013.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 54,
+      "url": "freeok7.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 55,
+      "url": "www.zhengyuzh.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 56,
+      "url": "www.nankaimba.org",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 57,
+      "url": "mv.702v.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 58,
+      "url": "www.19bid.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 59,
+      "url": "www.qrongl.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 60,
+      "url": "www.rr123.cc",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 61,
+      "url": "www.hainanwz.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 62,
+      "url": "www.yuanfangjx.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 63,
+      "url": "www.80sgod.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 64,
+      "url": "gz77.app",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 65,
+      "url": "gz1.co（引导下载页面）",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 66,
+      "url": "nangua888.com（引导下载）",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 67,
+      "url": "xn--ers80jrwu.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 68,
+      "url": "www.iyfn.cc",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 69,
+      "url": "www.yfvod.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 70,
+      "url": "www.ssdy.cc/",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 71,
+      "url": "www.jybnsm.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 72,
+      "url": "www.blackteacu.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 73,
+      "url": "movie.pypiao.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 74,
+      "url": "www.renruibiotech.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 75,
+      "url": "t.ikancc.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 76,
+      "url": "www.fujuzhen.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 77,
+      "url": "www.dlbytbq.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 78,
+      "url": "www.hbqajs.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 79,
+      "url": "m.zgyueshun.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 80,
+      "url": "www.jzxy315.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 81,
+      "url": "www.qsjj88.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 82,
+      "url": "www.20tv.cc",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 83,
+      "url": "www.epzhan.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 84,
+      "url": "v.dgbosun.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 85,
+      "url": "www.tuutv.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 86,
+      "url": "www.qitianzhengcai.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 87,
+      "url": "www.mdjmrxj.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 88,
+      "url": "m.ztjzzweb.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 89,
+      "url": "www.ahhy168.com",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 90,
+      "url": "tv.ziapi.cn",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    }
+  ],
+  "g_column": [
+    {
+      "row": 1,
+      "url": "https://www.tigian.com/album/xirenqimiaoye2.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 2,
+      "url": "https://www.chunyaedu.com/chunyaedudetail/3123/",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 3,
+      "url": "http://www.bjhkm.com/zongyi/xirenqimiaoye2/1-114.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 4,
+      "url": "http://hqgjzz.com/dbdl/159357.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 5,
+      "url": "http://www.xinyinte.com/voddetail/385220.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 6,
+      "url": "https://belcoscape.com/bepy/149494-1-116.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 7,
+      "url": "http://www.dazss.com/voddetail/670781.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 8,
+      "url": "https://tv.jhyw10086.com/voddetail/206570.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 9,
+      "url": "https://www.gtff88.com/voddetail/670781.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 10,
+      "url": "http://www.fdcdy.com/zongyi/xirenqimiaoye21/1-79.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 11,
+      "url": "http://www.jinlianchu.com/jlc/184219.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 12,
+      "url": "http://m.jinlianchu.com/jlc/184219.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 13,
+      "url": "https://www.zzbddt.com/voddetail/617285.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 14,
+      "url": "https://www.haixinhui.com/htdl/200318.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 15,
+      "url": "http://www.babocc.com/m/156582.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 16,
+      "url": "https://rr123.cc/detail/100800.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 17,
+      "url": "http://cangzhuang.com/zongyi/xirenqimiaoyedierji/",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 18,
+      "url": "https://m.mpkbuy.com/detail/187974.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 19,
+      "url": "http://www.dfxzxl.com/zongyi/xirenqimiaoyedierji/",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 20,
+      "url": "http://mzyaj.com/vbo/121441-0-0.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 21,
+      "url": "https://www.qhhxs.com/q/215127.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 22,
+      "url": "https://www.erpbit.com/rpbipy/172348-2-1.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 23,
+      "url": "https://www.ztjzzweb.com/ztdetail/186459.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 24,
+      "url": "https://cljtkj.com/zongyi/xirenqimiaoye2/1-1.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 25,
+      "url": "http://www.gangyi0086.com/detail/209816.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 26,
+      "url": "https://tv.dalisc.com/zongyi/xirenqimiaoye2/",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 27,
+      "url": "https://www.52jisuan.com/hechadetail/150751/",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 28,
+      "url": "https://www.gzhljykj.com/ngwupy/159169-2-95.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 29,
+      "url": "https://www.jstdkt.com/kkshiyidt/173669.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 30,
+      "url": "http://www.nmhengli.com/zongyi/xirenqimiaoye2/",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 31,
+      "url": "http://www.xyyxzzyc.com/voddetail/xirenqimiaoyedierji.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 32,
+      "url": "http://19bid.com/cvg/142579.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 33,
+      "url": "https://www.king48.com/jpyyvod/103686.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 34,
+      "url": "http://llxcgsjxx.com/zongyi/xirenqimiaoye2/",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 35,
+      "url": "http://www.dgsxzn.com/mbbadt/184867.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 36,
+      "url": "https://hbtaiyuan.com/zongyi/xirenqimiaoye2/1-71.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 37,
+      "url": "https://www.dmgxb.com/dmgxbdt/184342.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 38,
+      "url": "http://www.sddsn.com/nje/121277-0-47.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 39,
+      "url": "http://www.sdlygroup.cn/zongyi/xirenqimiaoye2/",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 40,
+      "url": "https://m.abadoc.com/p/143903-1-71.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 41,
+      "url": "http://www.lyzxdlgc.com/zongyi/xirenqimiaoye2/",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 42,
+      "url": "http://www.yongsheng56.com/zongyi/xirenqimiaoye2/",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 43,
+      "url": "https://www.lyjzedu.com/yjzeddt/184699.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 44,
+      "url": "https://www.hbwoxuanqiaojia.com/wfmbadt/178352.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 45,
+      "url": "https://www.zzzhongzhou.com/zhongzdt/161867.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 46,
+      "url": "http://www.yteedz.com/eny/121277.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 47,
+      "url": "https://www.weinfilm.com/weidetail/168076.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 48,
+      "url": "https://www.yingyuanvs.net/tcvod/208914.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 49,
+      "url": "http://www.cqxhjt.cn/cqdetail/213943.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 50,
+      "url": "http://www.yc010.com/jzxt/121486.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 51,
+      "url": "http://www.6skj.com/bxp/121366-0-0.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 52,
+      "url": "http://www.housezhibo.com/detail/159197.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 53,
+      "url": "http://www.szql2013.com/vsvod/162893.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 54,
+      "url": "https://freeok7.com/freeok-detail/165161.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 55,
+      "url": "https://www.zhengyuzh.com/gplay/217587-0-0.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 56,
+      "url": "https://www.nankaimba.org/navdl/137967.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 57,
+      "url": "https://mv.702v.com/v/203940/",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 58,
+      "url": "http://www.19bid.com/mko/142951-0-12.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 59,
+      "url": "https://www.qrongl.com/index.php/voddetail/89359.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 60,
+      "url": "https://www.rr123.cc/detail/100800.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 61,
+      "url": "https://www.hainanwz.com/dy/WiO778.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 62,
+      "url": "https://www.yuanfangjx.com/yunbo/310098",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 63,
+      "url": "https://www.80sgod.com/ju/40775（下载播放）",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 64,
+      "url": "https://gz77.app/videoDetail/105492",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 65,
+      "url": "https://xn--ers80jrwu.com/iyftv/84837/",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 66,
+      "url": "https://www.iyfn.cc/vod/2025494169",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 67,
+      "url": "https://www.yfvod.com/vodhtml/152311/",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 68,
+      "url": "https://www.ssdy.cc/video/400952.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 69,
+      "url": "https://www.jybnsm.com/jybview/208409.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 70,
+      "url": "http://www.blackteacu.com/guocanju/xiaoqiqingrang/",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 71,
+      "url": "https://movie.pypiao.com/play/73004-2-5.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 72,
+      "url": "https://www.renruibiotech.com/renview/204938.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 73,
+      "url": "https://t.ikancc.com/ccdt/166370.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 74,
+      "url": "https://www.fujuzhen.com/uzhedt/163160.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 75,
+      "url": "http://www.dlbytbq.com/guocanju/xiaoqiqingrang/",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 76,
+      "url": "https://www.hbqajs.com/qajsdt/183563.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 77,
+      "url": "http://m.zgyueshun.com/dyview/227261.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 78,
+      "url": "https://www.jzxy315.com/jzxy31dt/183055.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 79,
+      "url": "https://www.qsjj88.com/qsjview/208405.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 80,
+      "url": "https://www.20tv.cc/post/25083.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 81,
+      "url": "http://www.epzhan.com/guocanju/xiaoqiqingrang/",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 82,
+      "url": "https://v.dgbosun.com/dg/dlNCCS.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 83,
+      "url": "http://www.tuutv.com/vodplay/6000037-1-1.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 84,
+      "url": "https://www.qitianzhengcai.com/qitview/208383.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 85,
+      "url": "http://www.mdjmrxj.com/guocanju/xiaoqiqingrang/",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 86,
+      "url": "https://m.ztjzzweb.com/ztdetail/199601.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 87,
+      "url": "https://www.ahhy168.com/hhy168dt/194155.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    },
+    {
+      "row": 88,
+      "url": "https://tv.ziapi.cn/movie/index73682.html",
+      "screenshot": null,
+      "status": "failed",
+      "error": "无法访问: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev"
+    }
+  ],
+  "summary": {
+    "c_success": 17,
+    "c_failed": 73,
+    "g_success": 0,
+    "g_failed": 88
+  }
+}

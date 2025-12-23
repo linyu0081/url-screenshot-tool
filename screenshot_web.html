@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URL批量截图工具</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1600px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            font-size: 20px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #667eea;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .step-number {
+            background: #667eea;
+            color: white;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        .upload-area {
+            border: 3px dashed #667eea;
+            border-radius: 12px;
+            padding: 40px;
+            text-align: center;
+            background: #f8f9ff;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .upload-area:hover {
+            border-color: #764ba2;
+            background: #f0f2ff;
+        }
+
+        .upload-area.dragover {
+            border-color: #4CAF50;
+            background: #e8f5e9;
+        }
+
+        .upload-icon {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .upload-text {
+            font-size: 18px;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .upload-hint {
+            font-size: 14px;
+            color: #666;
+        }
+
+        input[type="file"] {
+            display: none;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .btn-primary:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-primary:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .btn-success {
+            background: #4CAF50;
+            color: white;
+        }
+
+        .btn-secondary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 10px 24px;
+            font-size: 14px;
+        }
+
+        .btn-secondary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+        }
+
+        .btn-success:hover {
+            background: #45a049;
+        }
+
+        .progress-section {
+            display: none;
+            background: #f8f9ff;
+            padding: 25px;
+            border-radius: 12px;
+            margin-top: 20px;
+        }
+
+        .progress-section.active {
+            display: block;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 40px;
+            background: #e0e0e0;
+            border-radius: 20px;
+            overflow: hidden;
+            position: relative;
+            margin-bottom: 15px;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+            transition: width 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 600;
+            font-size: 16px;
+        }
+
+        .progress-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .progress-item {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .progress-label {
+            font-size: 12px;
+            color: #666;
+            margin-bottom: 5px;
+        }
+
+        .progress-value {
+            font-size: 18px;
+            font-weight: 600;
+            color: #667eea;
+            word-break: break-all;
+        }
+
+        .stats {
+            display: none;
+            background: #f8f9ff;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+
+        .stats.active {
+            display: block;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .stat-value {
+            font-size: 32px;
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 5px;
+        }
+
+        .stat-label {
+            font-size: 14px;
+            color: #666;
+        }
+
+        .table-container {
+            display: none;
+            margin-top: 20px;
+            overflow-x: auto;
+            max-height: 600px;
+            overflow-y: auto;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .table-container.active {
+            display: block;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+        }
+
+        thead {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        th {
+            padding: 15px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #eee;
+        }
+
+        tr:hover {
+            background: #f8f9ff;
+        }
+
+        .url-cell {
+            max-width: 350px;
+            word-break: break-all;
+            font-size: 13px;
+            color: #667eea;
+        }
+
+        .screenshot-cell {
+            text-align: center;
+            width: 200px;
+        }
+
+        .screenshot-cell img {
+            max-width: 150px;
+            max-height: 100px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .screenshot-cell img:hover {
+            transform: scale(1.05);
+            border-color: #667eea;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .screenshot-cell.copying img {
+            animation: pulse 0.5s;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        .status-cell {
+            text-align: center;
+            width: 120px;
+        }
+
+        .status-badge {
+            display: inline-block;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .status-success {
+            background: #e8f5e9;
+            color: #2e7d32;
+        }
+
+        .status-error {
+            background: #ffebee;
+            color: #c62828;
+        }
+
+        .status-pending {
+            background: #fff3e0;
+            color: #ef6c00;
+        }
+
+        .status-loading {
+            background: #e3f2fd;
+            color: #1976d2;
+        }
+
+        .remark-cell {
+            width: 200px;
+        }
+
+        .remark-input {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 13px;
+        }
+
+        .remark-input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .actions {
+            margin-top: 20px;
+            text-align: center;
+            display: none;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        .actions.active {
+            display: flex;
+        }
+
+        .info-box {
+            background: #e3f2fd;
+            border-left: 4px solid #2196F3;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        .info-box h3 {
+            color: #1976d2;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        .info-box ul {
+            margin-left: 20px;
+        }
+
+        .info-box li {
+            margin: 5px 0;
+            color: #555;
+            font-size: 14px;
+        }
+
+        .spinner {
+            display: inline-block;
+            width: 14px;
+            height: 14px;
+            border: 2px solid #f3f3f3;
+            border-top: 2px solid #667eea;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin-right: 5px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .error-message {
+            color: #c62828;
+            font-size: 11px;
+            margin-top: 3px;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            max-width: 90%;
+            max-height: 90%;
+        }
+
+        .modal-content img {
+            max-width: 100%;
+            max-height: 90vh;
+            border-radius: 8px;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 20px;
+            right: 40px;
+            font-size: 40px;
+            color: white;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .modal-close:hover {
+            color: #667eea;
+        }
+
+        .copy-hint {
+            background: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 2000;
+            display: none;
+            animation: slideIn 0.3s;
+        }
+
+        .copy-hint.active {
+            display: block;
+        }
+
+        @keyframes slideIn {
+            from {
+                transform: translateX(400px);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        .file-info {
+            margin-top: 15px;
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+        }
+
+        .file-info.success {
+            color: #4CAF50;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📸 URL批量截图工具</h1>
+            <p>上传Excel/CSV文件，自动截图URL并生成可复制的表格</p>
+        </div>
+
+        <div class="content">
+            <!-- 步骤1: 上传文件 -->
+            <div class="section">
+                <div class="section-title">
+                    <span class="step-number">1</span>
+                    <span>上传文件</span>
+                </div>
+                <div class="upload-area" id="uploadArea">
+                    <div class="upload-icon">📄</div>
+                    <div class="upload-text">拖拽Excel/CSV文件到这里，或点击选择文件</div>
+                    <div class="upload-hint">支持 .xlsx, .xls, .csv 格式 | 文件需包含URL列</div>
+                    <input type="file" id="fileInput" accept=".xlsx,.xls,.csv">
+                </div>
+                <div class="file-info" id="fileInfo"></div>
+                
+                <!-- 导出模板按钮 -->
+                <div style="text-align: center; margin-top: 15px;">
+                    <button class="btn btn-secondary" id="templateBtn">
+                        📥 下载Excel模板
+                    </button>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <h3>📋 使用说明</h3>
+                <ul>
+                    <li>没有Excel模板？点击上方"下载Excel模板"按钮获取</li>
+                    <li>文件必须包含URL列（列名可以是：url、URL、网址、链接等）</li>
+                    <li>支持不带 https:// 的域名（如：www.baidu.com），会自动补充</li>
+                    <li>点击"开始截图"后会显示实时进度</li>
+                    <li>截图完成后可点击图片查看大图，或批量复制</li>
+                    <li>403、404等错误会显示具体原因，不会截图</li>
+                    <li>可导出为包含截图的Excel文件</li>
+                </ul>
+            </div>
+
+            <!-- 步骤2: 开始截图 -->
+            <div class="section" id="actionSection" style="display: none;">
+                <div class="section-title">
+                    <span class="step-number">2</span>
+                    <span>开始处理</span>
+                </div>
+                <div style="text-align: center;">
+                    <button class="btn btn-primary" id="startBtn">🚀 开始截图</button>
+                </div>
+
+                <div class="progress-section" id="progressSection">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill">0%</div>
+                    </div>
+                    <div class="progress-info">
+                        <div class="progress-item">
+                            <div class="progress-label">当前进度</div>
+                            <div class="progress-value" id="progressText">0 / 0</div>
+                        </div>
+                        <div class="progress-item">
+                            <div class="progress-label">正在处理</div>
+                            <div class="progress-value" id="currentUrl">-</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 统计信息 -->
+            <div class="stats" id="stats">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-value" id="totalCount">0</div>
+                        <div class="stat-label">总数</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value" id="successCount">0</div>
+                        <div class="stat-label">成功</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value" id="errorCount">0</div>
+                        <div class="stat-label">失败</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value" id="pendingCount">0</div>
+                        <div class="stat-label">待处理</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 步骤3: 查看结果 -->
+            <div class="section">
+                <div class="section-title" style="display: none;" id="resultTitle">
+                    <span class="step-number">3</span>
+                    <span>查看结果并复制</span>
+                </div>
+                <div class="table-container" id="tableContainer">
+                    <table id="resultTable">
+                        <thead>
+                            <tr>
+                                <th style="width: 50px;">#</th>
+                                <th style="width: 400px;">URL</th>
+                                <th style="width: 200px;">截图</th>
+                                <th style="width: 150px;">状态</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tableBody">
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- 操作按钮 -->
+            <div class="actions" id="actions">
+                <button class="btn btn-success" id="copyColumnBtn">📋 复制截图列</button>
+                <button class="btn btn-primary" id="exportBtn">💾 导出Excel</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 图片预览模态框 -->
+    <div class="modal" id="imageModal">
+        <span class="modal-close" id="modalClose">&times;</span>
+        <div class="modal-content">
+            <img id="modalImage" src="" alt="预览">
+        </div>
+    </div>
+
+    <!-- 复制提示 -->
+    <div class="copy-hint" id="copyHint">✓ 已复制到剪贴板</div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <script>
+        // API基础URL
+        const API_BASE = 'http://localhost:8080/api';
+
+        // 全局变量
+        let urlData = [];
+        let pollingInterval = null;
+
+        // DOM元素
+        const uploadArea = document.getElementById('uploadArea');
+        const fileInput = document.getElementById('fileInput');
+        const fileInfo = document.getElementById('fileInfo');
+        const actionSection = document.getElementById('actionSection');
+        const startBtn = document.getElementById('startBtn');
+        const progressSection = document.getElementById('progressSection');
+        const progressFill = document.getElementById('progressFill');
+        const progressText = document.getElementById('progressText');
+        const currentUrlEl = document.getElementById('currentUrl');
+        const tableContainer = document.getElementById('tableContainer');
+        const tableBody = document.getElementById('tableBody');
+        const stats = document.getElementById('stats');
+        const actions = document.getElementById('actions');
+        const resultTitle = document.getElementById('resultTitle');
+        const imageModal = document.getElementById('imageModal');
+        const modalImage = document.getElementById('modalImage');
+        const modalClose = document.getElementById('modalClose');
+        const copyHint = document.getElementById('copyHint');
+
+        // 上传区域事件
+        uploadArea.addEventListener('click', () => fileInput.click());
+        
+        uploadArea.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            uploadArea.classList.add('dragover');
+        });
+        
+        uploadArea.addEventListener('dragleave', () => {
+            uploadArea.classList.remove('dragover');
+        });
+        
+        uploadArea.addEventListener('drop', (e) => {
+            e.preventDefault();
+            uploadArea.classList.remove('dragover');
+            const file = e.dataTransfer.files[0];
+            if (file) handleFile(file);
+        });
+
+        fileInput.addEventListener('change', (e) => {
+            const file = e.target.files[0];
+            if (file) handleFile(file);
+        });
+
+        // 导出模板按钮
+        document.getElementById('templateBtn').addEventListener('click', async () => {
+            try {
+                showCopyHint('正在生成模板...');
+                
+                const response = await fetch(`${API_BASE}/template`);
+                
+                if (response.ok) {
+                    const blob = await response.blob();
+                    const url = window.URL.createObjectURL(blob);
+                    const a = document.createElement('a');
+                    a.href = url;
+                    a.download = 'URL截图模板.xlsx';
+                    document.body.appendChild(a);
+                    a.click();
+                    document.body.removeChild(a);
+                    window.URL.revokeObjectURL(url);
+                    
+                    showCopyHint('✓ 模板已下载');
+                } else {
+                    showCopyHint('❌ 模板下载失败');
+                }
+            } catch (error) {
+                console.error('下载模板失败:', error);
+                showCopyHint('❌ 模板下载失败');
+            }
+        });
+
+        // 处理文件
+        function handleFile(file) {
+            const fileName = file.name;
+            const fileExt = fileName.split('.').pop().toLowerCase();
+
+            if (!['xlsx', 'xls', 'csv'].includes(fileExt)) {
+                alert('请上传Excel或CSV文件！');
+                return;
+            }
+
+            fileInfo.innerHTML = `<span class="success">✓ 已选择文件: ${fileName}</span>`;
+
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                try {
+                    const data = new Uint8Array(e.target.result);
+                    const workbook = XLSX.read(data, { type: 'array' });
+                    const firstSheet = workbook.Sheets[workbook.SheetNames[0]];
+                    const jsonData = XLSX.utils.sheet_to_json(firstSheet);
+
+                    parseUrlData(jsonData);
+                } catch (error) {
+                    alert('文件解析失败: ' + error.message);
+                }
+            };
+            reader.readAsArrayBuffer(file);
+        }
+
+        // 解析URL数据
+        async function parseUrlData(data) {
+            if (data.length === 0) {
+                alert('文件中没有数据！');
+                return;
+            }
+
+            // 查找URL列
+            const firstRow = data[0];
+            const urlColumn = Object.keys(firstRow).find(key =>
+                ['url', 'URL', '网址', '链接', 'link', 'Link'].some(keyword => key.includes(keyword))
+            );
+
+            if (!urlColumn) {
+                alert('未找到URL列！\n请确保文件中有名为"url"、"URL"、"网址"或"链接"的列');
+                return;
+            }
+
+            const urls = data.map(row => row[urlColumn])
+                            .filter(url => url && url.trim());
+
+            if (urls.length === 0) {
+                alert('没有找到有效的URL！');
+                return;
+            }
+
+            // 发送到服务器
+            try {
+                const response = await fetch(`${API_BASE}/upload`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ urls })
+                });
+
+                const result = await response.json();
+                
+                if (result.success) {
+                    urlData = urls.map((url, index) => ({
+                        index: index + 1,
+                        url,
+                        screenshot: null,
+                        status: 'pending',
+                        error: '',
+                        remark: ''
+                    }));
+
+                    displayTable();
+                    actionSection.style.display = 'block';
+                    stats.classList.add('active');
+                    resultTitle.style.display = 'flex';
+                    updateStats();
+
+                    fileInfo.innerHTML += `<br><span style="color: #667eea;">找到 ${urls.length} 个URL，已上传到服务器</span>`;
+                }
+            } catch (error) {
+                alert('上传失败: ' + error.message + '\n请确保服务器正在运行');
+            }
+        }
+
+        // 显示表格
+        function displayTable() {
+            tableBody.innerHTML = '';
+            urlData.forEach((item, index) => {
+                const row = document.createElement('tr');
+                row.innerHTML = `
+                    <td>${item.index}</td>
+                    <td class="url-cell">${item.url}</td>
+                    <td class="screenshot-cell" id="screenshot-${index}">
+                        ${item.screenshot ? `<img src="${item.screenshot}" alt="截图" onclick="showImageModal('${item.screenshot}')">` : '-'}
+                    </td>
+                    <td class="status-cell" id="status-${index}">
+                        ${getStatusBadge(item.status, item.error)}
+                    </td>
+                `;
+                tableBody.appendChild(row);
+            });
+            tableContainer.classList.add('active');
+        }
+
+        // 获取状态徽章
+        function getStatusBadge(status, error) {
+            const badges = {
+                'pending': '<span class="status-badge status-pending">待处理</span>',
+                'loading': '<span class="status-badge status-loading"><span class="spinner"></span>处理中</span>',
+                'success': '<span class="status-badge status-success">✓ 成功</span>',
+                'error': `<span class="status-badge status-error">✗ ${error || '失败'}</span>`
+            };
+            return badges[status] || badges['pending'];
+        }
+
+        // 更新统计
+        function updateStats() {
+            document.getElementById('totalCount').textContent = urlData.length;
+            document.getElementById('successCount').textContent = urlData.filter(item => item.status === 'success').length;
+            document.getElementById('errorCount').textContent = urlData.filter(item => item.status === 'error').length;
+            document.getElementById('pendingCount').textContent = urlData.filter(item => item.status === 'pending').length;
+        }
+
+        // 开始截图
+        startBtn.addEventListener('click', async () => {
+            try {
+                const response = await fetch(`${API_BASE}/start`, {
+                    method: 'POST'
+                });
+
+                const result = await response.json();
+                
+                if (result.success) {
+                    startBtn.disabled = true;
+                    startBtn.textContent = '处理中...';
+                    progressSection.classList.add('active');
+                    
+                    // 开始轮询状态
+                    startPolling();
+                }
+            } catch (error) {
+                alert('启动失败: ' + error.message);
+            }
+        });
+
+        // 轮询状态
+        function startPolling() {
+            pollingInterval = setInterval(async () => {
+                try {
+                    const response = await fetch(`${API_BASE}/status`);
+                    const status = await response.json();
+
+                    // 更新进度条
+                    const progress = status.total > 0 
+                        ? Math.round((status.current_index / status.total) * 100)
+                        : 0;
+                    
+                    progressFill.style.width = progress + '%';
+                    progressFill.textContent = progress + '%';
+                    progressText.textContent = `${status.current_index} / ${status.total}`;
+                    currentUrlEl.textContent = status.current_url || '完成';
+
+                    // 更新结果
+                    if (status.results && status.results.length > 0) {
+                        updateResults(status.results);
+                    }
+
+                    // 检查是否完成
+                    if (!status.is_processing && status.current_index > 0) {
+                        stopPolling();
+                        startBtn.textContent = '✓ 处理完成';
+                        actions.classList.add('active');
+                    }
+                } catch (error) {
+                    console.error('获取状态失败:', error);
+                }
+            }, 1000);
+        }
+
+        // 停止轮询
+        function stopPolling() {
+            if (pollingInterval) {
+                clearInterval(pollingInterval);
+                pollingInterval = null;
+            }
+        }
+
+        // 更新结果
+        function updateResults(results) {
+            results.forEach((result, index) => {
+                if (index < urlData.length) {
+                    urlData[index].screenshot = result.screenshot;
+                    urlData[index].status = result.status;
+                    urlData[index].error = result.error;
+                    
+                    updateTableRow(index);
+                }
+            });
+            updateStats();
+        }
+
+        // 更新表格行
+        function updateTableRow(index) {
+            const item = urlData[index];
+            const screenshotCell = document.getElementById(`screenshot-${index}`);
+            const statusCell = document.getElementById(`status-${index}`);
+            
+            if (item.screenshot) {
+                screenshotCell.innerHTML = `<img src="${item.screenshot}" alt="截图" onclick="showImageModal('${item.screenshot}')">`;
+            }
+            
+            statusCell.innerHTML = getStatusBadge(item.status, item.error);
+        }
+
+        // 显示图片模态框
+        function showImageModal(src) {
+            modalImage.src = src;
+            imageModal.classList.add('active');
+        }
+
+        modalClose.addEventListener('click', () => {
+            imageModal.classList.remove('active');
+        });
+
+        imageModal.addEventListener('click', (e) => {
+            if (e.target === imageModal) {
+                imageModal.classList.remove('active');
+            }
+        });
+
+        // 复制截图列
+        document.getElementById('copyColumnBtn').addEventListener('click', async () => {
+            const screenshots = urlData
+                .filter(item => item.screenshot)
+                .map(item => item.screenshot);
+            
+            if (screenshots.length === 0) {
+                alert('没有可复制的截图！');
+                return;
+            }
+
+            try {
+                // 创建临时容器用于HTML格式
+                const html = screenshots.map((src, i) => 
+                    `<img src="${src}" alt="截图${i+1}">`
+                ).join('');
+
+                // 复制HTML到剪贴板
+                await navigator.clipboard.write([
+                    new ClipboardItem({
+                        'text/html': new Blob([html], { type: 'text/html' })
+                    })
+                ]);
+
+                showCopyHint();
+                
+                // 添加复制动画
+                document.querySelectorAll('.screenshot-cell').forEach(cell => {
+                    cell.classList.add('copying');
+                    setTimeout(() => cell.classList.remove('copying'), 500);
+                });
+            } catch (error) {
+                alert('复制失败: ' + error.message + '\n\n提示：可以尝试手动选择图片后复制');
+            }
+        });
+
+        // 导出Excel
+        document.getElementById('exportBtn').addEventListener('click', async () => {
+            try {
+                showCopyHint('正在导出Excel...');
+                
+                const response = await fetch(`${API_BASE}/export`, {
+                    method: 'POST'
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    // 下载文件
+                    const downloadUrl = `${API_BASE.replace('/api', '')}${result.download_url}`;
+                    const a = document.createElement('a');
+                    a.href = downloadUrl;
+                    a.download = result.filename;
+                    document.body.appendChild(a);
+                    a.click();
+                    document.body.removeChild(a);
+                    
+                    showCopyHint('✓ Excel文件已下载');
+                } else {
+                    showCopyHint('❌ 导出失败: ' + result.error);
+                }
+            } catch (error) {
+                console.error('导出失败:', error);
+                showCopyHint('❌ 导出失败');
+            }
+        });
+
+        // 显示复制提示
+        function showCopyHint(text = '✓ 已复制到剪贴板') {
+            copyHint.textContent = text;
+            copyHint.classList.add('active');
+            setTimeout(() => {
+                copyHint.classList.remove('active');
+            }, 2000);
+        }
+    </script>
+</body>
+</html>
